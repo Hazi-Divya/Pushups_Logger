@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block head %}
+    {{ super()}}
+    <link rel="stylesheet" href="{{ url_for('static', filename= 'extended_beauty.css') }}"/>
+
+{% endblock %}
+{% block content %}
+  <h1> Hello! </h1>
+  <center>
+    <image src="{{ url_for('static', filename= 'images/pushup.jpeg') }}" alt="Pushp-Up image" width="700px" height="400px">
+  </center>
+
+  <p> 
+     Welcome to your pushups-logger! <br />This web app is a minimal clone of
+    <a href="http://www.pushupslogger.com">http://www.pushupslogger.com</a> to
+    implement basic CRUD and User Authentication functionality using Flask. You
+    can add your push-ups workout here, track and visualise(<i
+      >update coming soon</i
+    >) them.
+  </p>
+{% endblock %}
